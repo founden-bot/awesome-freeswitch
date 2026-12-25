@@ -79,6 +79,8 @@ A curated list of awesome FreeSWITCH resources, modules, frameworks, libraries a
 - [ICTPBX Community Edition](https://github.com/ictinnovations/ictpbx-community-edition) - Multi-tenant PBX packaging FreeSWITCH and FusionPBX with a REST API. `MPL-2.0` `PHP`
 - [PBX-MCP](https://github.com/ictinnovations/pbx-mcp) - MCP server that lets an AI assistant query a live FreeSWITCH over the Event Socket: channels, registrations and calls. `TypeScript`
 
+- [pbx-prompt-converter](https://github.com/founden-bot/pbx-prompt-converter) - Zero-dependency browser and Python CLI audio converter for FreeSWITCH/FusionPBX/Asterisk prompts (anti-aliased 8 kHz/16 kHz PCM WAV, G.711 u-law/A-law) plus 2027 holiday calendars. `MIT` `JavaScript` `Python`
+
 ## Resources
 
 - [FreeSWITCH Chinese voice prompts](https://github.com/rts-cn/zh) - Chinese voice prompts for FreeSWITCH. `MPL-2.0`
